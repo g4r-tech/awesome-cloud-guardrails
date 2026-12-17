@@ -1024,6 +1024,19 @@
     ]
   },
   {
+    "name": "Ironlined Terraform Egress Analyzer",
+    "website": "https://github.com/Ironlined/aws-readiness-tools/blob/main/guides/egress-plan.md",
+    "category": "IaC Security",
+    "clouds": [
+      "AWS"
+    ],
+    "type": "Open Source",
+    "distinct": "Reads Terraform plan JSON locally to flag broad outbound rules, trace EC2 references to security groups and identify planned gateway endpoints.",
+    "compliance": [
+      "NIST"
+    ]
+  },
+  {
     "name": "ZeusCloud",
     "website": "https://github.com/Zeus-Labs/ZeusCloud",
     "category": "CSPM",
